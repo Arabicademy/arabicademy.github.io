@@ -10978,7 +10978,10 @@
    "front": "אַזְמֶה",
    "back": "פקק תנועה / צרה",
    "form": "יחיד",
-   "gender": null
+   "gender": null,
+   "accept": [
+    "פקק"
+   ]
   },
   {
    "meeting": 11,
@@ -10986,7 +10989,10 @@
    "front": "אַזְמַאת",
    "back": "פקקי תנועה / צרות",
    "form": "רבים",
-   "gender": null
+   "gender": null,
+   "accept": [
+    "פקקים"
+   ]
   },
   {
    "meeting": 11,
@@ -12186,7 +12192,10 @@
    "front": "פֻרֻן",
    "back": "תנור אפייה",
    "form": "יחיד",
-   "gender": null
+   "gender": null,
+   "accept": [
+    "תנור"
+   ]
   },
   {
    "meeting": 13,
@@ -12194,7 +12203,10 @@
    "front": "פְרַאן",
    "back": "תנורי אפייה",
    "form": "רבים",
-   "gender": null
+   "gender": null,
+   "accept": [
+    "תנורים"
+   ]
   },
   {
    "meeting": 13,
@@ -12702,7 +12714,7 @@
   {
    "meeting": 14,
    "id": 1636,
-   "front": "תַלַّאגֶ'ה, בַּרַّאד",
+   "front": "תַלַّאגֶ'ה",
    "back": "מקרר",
    "form": null,
    "gender": null
@@ -12913,7 +12925,10 @@
    "front": "פַנַّאן",
    "back": "אמן",
    "form": "יחיד",
-   "gender": null
+   "gender": null,
+   "accept": [
+    "אומן"
+   ]
   },
   {
    "meeting": 14,
@@ -12921,7 +12936,10 @@
    "front": "פַנַّאנִין",
    "back": "אמנים",
    "form": "רבים",
-   "gender": null
+   "gender": null,
+   "accept": [
+    "אומנים"
+   ]
   },
   {
    "meeting": 14,
@@ -13217,7 +13235,10 @@
    "front": "מֻפְתִי",
    "back": "פוסק הלכה מוסלמי",
    "form": null,
-   "gender": null
+   "gender": null,
+   "accept": [
+    "פוסק הלכה"
+   ]
   },
   {
    "meeting": 14,
@@ -13225,7 +13246,10 @@
    "front": "פַתְוַא",
    "back": "פסק הלכה מוסלמי",
    "form": null,
-   "gender": null
+   "gender": null,
+   "accept": [
+    "פסק הלכה"
+   ]
   },
   {
    "meeting": 14,
@@ -13294,7 +13318,7 @@
   {
    "meeting": 14,
    "id": 1710,
-   "front": "וִשّ, וִגّ'",
+   "front": "וִשّ",
    "back": "פרצוף",
    "form": null,
    "gender": null
@@ -14504,6 +14528,22 @@
    "id": 1861,
    "front": "אוֹעֻכֹּם",
    "back": "שימו לב / היזהרו",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 14,
+   "id": 1862,
+   "front": "בַּרַّאד",
+   "back": "מקרר",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 14,
+   "id": 1863,
+   "front": "וִגّ'",
+   "back": "פרצוף",
    "form": null,
    "gender": null
   }
