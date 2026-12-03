@@ -191,7 +191,7 @@ try {
     throw new Error("React / ReactDOM לא נטענו מה-CDN (בדוק חיבור לאינטרנט או חסימת סקריפטים).");
   }
 "use strict";
-const APP_BUILD = "25.11 · 128";   // bump this every time the file is replaced
+const APP_BUILD = "03.12 · 129";   // bump this every time the file is replaced
 
 /* The institute logo, carried inline so the page stays a single file.
    STAMP is the round seal (full-screen waits); LOCKUP is the horizontal name
@@ -2840,8 +2840,8 @@ const DEFAULT_VOCAB = [
     { id: 1405, front: "מֻטַ'אהַרַה", back: "הפגנה", topic: "כללי", form: "יחיד", pair: [1406], meeting: 11 },
     { id: 1406, front: "מֻטַ'אהַרַאת", back: "הפגנות", topic: "כללי", form: "רבים", pair: [1405], meeting: 11 },
     { id: 1407, front: "זַחְמֶה", back: "צפיפות / פקק תנועה", topic: "כללי", meeting: 11 },
-    { id: 1408, front: "אַזְמֶה", back: "פקק תנועה / צרה", topic: "כללי", form: "יחיד", pair: [1409], meeting: 11 },
-    { id: 1409, front: "אַזְמַאת", back: "פקקי תנועה / צרות", topic: "כללי", form: "רבים", pair: [1408], meeting: 11 },
+    { id: 1408, front: "אַזְמֶה", back: "פקק תנועה / צרה", accept: ["פקק"], topic: "כללי", form: "יחיד", pair: [1409], meeting: 11 },
+    { id: 1409, front: "אַזְמַאת", back: "פקקי תנועה / צרות", accept: ["פקקים"], topic: "כללי", form: "רבים", pair: [1408], meeting: 11 },
     { id: 1410, front: "חַדַא", back: "אדם כלשהו", topic: "כללי", meeting: 11 },
     { id: 1411, front: "מִשְוַאר", back: "נסיעה / הליכה לסידורים / טיול", topic: "כללי", form: "יחיד", pair: [1412], meeting: 11 },
     { id: 1412, front: "מַשַאוִיר", back: "נסיעות / טיולים", topic: "כללי", form: "רבים", pair: [1411], meeting: 11 },
@@ -2994,8 +2994,8 @@ const DEFAULT_VOCAB = [
     { id: 1569, front: "רְבַּאע", back: "רבעים", topic: "זמן", form: "רבים", pair: [1568], meeting: 13 },
     { id: 1570, front: "תֻלְת", back: "שליש", topic: "זמן", form: "יחיד", pair: [1571], meeting: 13 },
     { id: 1571, front: "תְלַאת", back: "שלישים", topic: "זמן", form: "רבים", pair: [1570], meeting: 13 },
-    { id: 1572, front: "פֻרֻן", back: "תנור אפייה", topic: "חפצים", form: "יחיד", pair: [1573], meeting: 13 },
-    { id: 1573, front: "פְרַאן", back: "תנורי אפייה", topic: "חפצים", form: "רבים", pair: [1572], meeting: 13 },
+    { id: 1572, front: "פֻרֻן", back: "תנור אפייה", accept: ["תנור"], topic: "חפצים", form: "יחיד", pair: [1573], meeting: 13 },
+    { id: 1573, front: "פְרַאן", back: "תנורי אפייה", accept: ["תנורים"], topic: "חפצים", form: "רבים", pair: [1572], meeting: 13 },
     { id: 1574, front: "עֻטְלֶה", back: "חופשה / פגרה", topic: "זמן", meeting: 13 },
     { id: 1575, front: "צֵיפ", back: "קיץ", topic: "זמן", form: "יחיד", pair: [1576], meeting: 13 },
     { id: 1576, front: "צְיוּפ", back: "קיצים", topic: "זמן", form: "רבים", pair: [1575], meeting: 13 },
@@ -3058,7 +3058,8 @@ const DEFAULT_VOCAB = [
     { id: 1633, front: "חַ'סַאיֶר", back: "הפסדים", topic: "כללי", form: "רבים", pair: [1632], meeting: 13 },
     { id: 1634, front: "רִבֶּח", back: "רווח", topic: "כללי", form: "יחיד", pair: [1635], meeting: 13 },
     { id: 1635, front: "אַרְבַּאח", back: "רווחים", topic: "כללי", form: "רבים", pair: [1634], meeting: 13 },
-    { id: 1636, front: "תַלַّאגֶ'ה, בַּרַّאד", back: "מקרר", topic: "חפצים", meeting: 14 },
+    { id: 1636, front: "תַלַّאגֶ'ה", back: "מקרר", topic: "חפצים", meeting: 14 },
+    { id: 1862, front: "בַּרַّאד", back: "מקרר", topic: "חפצים", meeting: 14 },
     { id: 1637, front: "רַאיְ", back: "דיעה", topic: "כללי", meeting: 14 },
     { id: 1638, front: "מִחְרֵז", back: "משתלם / בעל כדאיות", topic: "תארים", meeting: 14 },
     { id: 1639, front: "(א)לְבַּלַדֶה (א)לְקַדִימֶה", back: "העיר העתיקה", topic: "מקומות", meeting: 14 },
@@ -3084,8 +3085,8 @@ const DEFAULT_VOCAB = [
     { id: 1659, front: "אֻעְ'נִיֶה", back: "שיר", topic: "כללי", form: "יחיד", pair: [1660], meeting: 14 },
     { id: 1660, front: "אַעַ'אנִי", back: "שירים", topic: "כללי", form: "רבים", pair: [1659], meeting: 14 },
     { id: 1661, front: "בַּאל", back: "נפש / דעת / תשומת לב", topic: "כללי", meeting: 14 },
-    { id: 1662, front: "פַנַّאן", back: "אמן", topic: "אנשים ותפקידים", form: "יחיד", pair: [1663], meeting: 14 },
-    { id: 1663, front: "פַנַّאנִין", back: "אמנים", topic: "אנשים ותפקידים", form: "רבים", pair: [1662], meeting: 14 },
+    { id: 1662, front: "פַנַّאן", back: "אמן", accept: ["אומן"], topic: "אנשים ותפקידים", form: "יחיד", pair: [1663], meeting: 14 },
+    { id: 1663, front: "פַנַّאנִין", back: "אמנים", accept: ["אומנים"], topic: "אנשים ותפקידים", form: "רבים", pair: [1662], meeting: 14 },
     { id: 1664, front: "אֻרְדֻנִי", back: "ירדני", topic: "תארים", meeting: 14 },
     { id: 1665, front: "אוֹרוֹבַّא", back: "אירופה", topic: "מקומות", meeting: 14 },
     { id: 1666, front: "שַמֵّת הַוַא", back: "טיול (הרחת אוויר)", topic: "כללי", meeting: 14 },
@@ -3122,8 +3123,8 @@ const DEFAULT_VOCAB = [
     { id: 1697, front: "תַגְ'רִבֶּה", back: "ניסיון", topic: "כללי", meeting: 14 },
     { id: 1698, front: "אִלְעַצְרִיַّאת", back: "תחילת אחר הצהריים", topic: "זמן", meeting: 14 },
     { id: 1699, front: "צַ'רוּרִי", back: "דחוף", topic: "תארים", meeting: 14 },
-    { id: 1700, front: "מֻפְתִי", back: "פוסק הלכה מוסלמי", topic: "אנשים ותפקידים", meeting: 14 },
-    { id: 1701, front: "פַתְוַא", back: "פסק הלכה מוסלמי", topic: "כללי", meeting: 14 },
+    { id: 1700, front: "מֻפְתִי", back: "פוסק הלכה מוסלמי", accept: ["פוסק הלכה"], topic: "אנשים ותפקידים", meeting: 14 },
+    { id: 1701, front: "פַתְוַא", back: "פסק הלכה מוסלמי", accept: ["פסק הלכה"], topic: "כללי", meeting: 14 },
     { id: 1702, front: "וַרְטַה", back: "תסבוכת / הסתבכות", topic: "כללי", meeting: 14 },
     { id: 1703, front: "עִיסַא", back: "שם של גבר (ישו)", topic: "אנשים ותפקידים", meeting: 14 },
     { id: 1704, front: "נַגַّ'אר", back: "נגר", topic: "אנשים ותפקידים", form: "יחיד", pair: [1705], meeting: 14 },
@@ -3132,7 +3133,8 @@ const DEFAULT_VOCAB = [
     { id: 1707, front: "מִרְתַאח", back: "רגוע / נינוח", topic: "תארים", meeting: 14 },
     { id: 1708, front: "קַלְקַאן", back: "דואג / מודאג", topic: "תארים", meeting: 14 },
     { id: 1709, front: "קַלַק", back: "דאגה", topic: "כללי", meeting: 14 },
-    { id: 1710, front: "וִשّ, וִגّ'", back: "פרצוף", topic: "כללי", meeting: 14 },
+    { id: 1710, front: "וִשّ", back: "פרצוף", topic: "כללי", meeting: 14 },
+    { id: 1863, front: "וִגّ'", back: "פרצוף", topic: "כללי", meeting: 14 },
     { id: 1711, front: "אִפְתִתַאח", back: "פתיחה / התחלה / חנוכה", topic: "כללי", meeting: 14 },
     { id: 1712, front: "מַסְרַח", back: "תיאטרון", topic: "מקומות", meeting: 14 },
     { id: 1713, front: "עַזִימֶה", back: "הזמנה", topic: "כללי", form: "יחיד", pair: [1714], meeting: 14 },
@@ -5717,9 +5719,15 @@ function reportCurrent(r) {
     const item = bank.find((x) => x.id === r.id);
     return item ? reportFaces(r.deck, item) : null;
 }
+/* Reports answered in a release without the card's text changing — a
+   spelling accepted under a report filed as a translation fault, say. A
+   report on one of these cards made before that moment counts as fixed. */
+const RESOLVED_REPORTS = { "vocab:1614": 1796310877881, "vocab:1615": 1796310877881, "vocab:53": 1796310877881, "vocab:353": 1796310877881 };
+
 function reportIsFixed(r) {
     const now = reportCurrent(r);
     if (!now) return false;
+    if (!r.accept && RESOLVED_REPORTS[r.key] && (r.at || 0) <= RESOLVED_REPORTS[r.key]) return true;
     /* An extra spelling is done once the store itself accepts it. */
     if (r.accept) {
         const item = (REPORT_BANKS()[r.deck] || []).find((x) => x.id === r.id);
@@ -5830,7 +5838,10 @@ function ReportButton({ item }) {
     }, [thanks]);
     const target = reportFromItem(item);
     if (!api || !target) return null;
-    const on = api.has(target.key);
+    /* Copper while the report is open; plain again once the card is fixed,
+       though the report stays in the list (marked "תוקן") until cleared. */
+    const mine = api.get(target.key);
+    const on = !!mine && !reportIsFixed(mine);
     return React.createElement(React.Fragment, null,
         React.createElement("button", {
             type: "button", className: "zl-flag", "data-on": on ? "true" : "false",
