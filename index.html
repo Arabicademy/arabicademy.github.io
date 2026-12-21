@@ -191,7 +191,7 @@ try {
     throw new Error("React / ReactDOM לא נטענו מה-CDN (בדוק חיבור לאינטרנט או חסימת סקריפטים).");
   }
 "use strict";
-const APP_BUILD = "21.12 · 131";   // bump this every time the file is replaced
+const APP_BUILD = "21.12 · 132";   // bump this every time the file is replaced
 
 /* The institute logo, carried inline so the page stays a single file.
    STAMP is the round seal (full-screen waits); LOCKUP is the horizontal name
@@ -3286,6 +3286,59 @@ const DEFAULT_VOCAB = [
     { id: 1853, front: "גִ'הַאת", back: "כיוונים / צדדים / גורמים", topic: "כללי", form: "רבים", pair: [1749], meeting: 14 },
     { id: 1854, front: "סַגַ'אגִ'יד", back: "שטיחי תפילה / שטיחים", topic: "חפצים", form: "רבים", pair: [1772], meeting: 15 },
     { id: 1855, front: "צֻדַפ", back: "מקרה / במקרה / באקראי", topic: "כללי", form: "רבים", pair: [1813], meeting: 15 },
+    // ---- meeting 16 ----
+    { id: 1864, front: "וַגַ'ע", back: "כאב", topic: "בריאות", meeting: 16 },
+    { id: 1865, front: "צֻדַאע", back: "כאב ראש", topic: "בריאות", meeting: 16 },
+    { id: 1866, front: "דַוַא", back: "תרופה", topic: "בריאות", form: "יחיד", pair: [1867], meeting: 16 },
+    { id: 1867, front: "אַדְוִיֶה", back: "תרופות", topic: "בריאות", form: "רבים", pair: [1866], meeting: 16 },
+    { id: 1868, front: "סַעְלֶה", back: "שיעול", topic: "בריאות", meeting: 16 },
+    { id: 1869, front: "רַשֶח", back: "הצטננות", topic: "בריאות", meeting: 16 },
+    { id: 1870, front: "גֻ'רֶח", back: "פצע", topic: "בריאות", meeting: 16 },
+    { id: 1871, front: "צַיְדַלִיֶּה", back: "בית מרקחת", topic: "בריאות", meeting: 16 },
+    { id: 1872, front: "סֻחוּנֶה", back: "חום גבוה", topic: "בריאות", meeting: 16 },
+    { id: 1873, front: "בַּטֶן", back: "בטן", topic: "בריאות", meeting: 16 },
+    { id: 1874, front: "סִן", back: "שן", topic: "בריאות", form: "יחיד", pair: [1875], meeting: 16 },
+    { id: 1875, front: "אַסְנַאן", back: "שיניים", topic: "בריאות", form: "רבים", pair: [1874], meeting: 16 },
+    { id: 1876, front: "חְצַאן", back: "סוס", topic: "חיות", meeting: 16 },
+    { id: 1877, front: "גַ'מַל", back: "גמל", topic: "חיות", meeting: 16 },
+    { id: 1878, front: "בַּקַרַה", back: "פרה", topic: "חיות", meeting: 16 },
+    { id: 1879, front: "דְגַ'אגֶ'ה", back: "תרנגולת", topic: "חיות", meeting: 16 },
+    { id: 1880, front: "סַמַכֶּה", back: "דג", topic: "חיות", meeting: 16 },
+    { id: 1881, front: "עַצְפוּר", back: "ציפור", topic: "חיות", meeting: 16 },
+    { id: 1882, front: "חְמַאר", back: "חמור", topic: "חיות", meeting: 16 },
+    { id: 1883, front: "גַ'אכֵּית", back: "מעיל", topic: "לבוש", meeting: 16 },
+    { id: 1884, front: "פֻסְטַאן", back: "שמלה", topic: "לבוש", meeting: 16 },
+    { id: 1885, front: "תַנּוּרַה", back: "חצאית", topic: "לבוש", meeting: 16 },
+    { id: 1886, front: "שוֹרְט", back: "מכנסיים קצרים", topic: "לבוש", meeting: 16 },
+    { id: 1887, front: "כַּלְסַאת", back: "גרביים", topic: "לבוש", meeting: 16 },
+    { id: 1888, front: "חִזַאם", back: "חגורה", topic: "לבוש", meeting: 16 },
+    { id: 1889, front: "בֵיצַ'ה", back: "ביצה", topic: "אוכל", meeting: 16 },
+    { id: 1890, front: "גִ'בְּנֶה", back: "גבינה", topic: "אוכל", meeting: 16 },
+    { id: 1891, front: "לַבַּן", back: "יוגורט", topic: "אוכל", meeting: 16 },
+    { id: 1892, front: "זֻבְּדֶה", back: "חמאה", topic: "אוכל", meeting: 16 },
+    { id: 1893, front: "מִלֶח", back: "מלח", topic: "אוכל", meeting: 16 },
+    { id: 1894, front: "רֻז", back: "אורז", topic: "אוכל", meeting: 16 },
+    { id: 1895, front: "בַּטַאטַה", back: "תפוחי אדמה", topic: "אוכל", meeting: 16 },
+    { id: 1896, front: "בַּצַל", back: "בצל", topic: "אוכל", meeting: 16 },
+    { id: 1897, front: "עַסַל", back: "דבש", topic: "אוכל", meeting: 16 },
+    { id: 1898, front: "שוֹרַבַּה", back: "מרק", topic: "אוכל", meeting: 16 },
+    { id: 1899, front: "תַלֶג'", back: "שלג", topic: "טבע", meeting: 16 },
+    { id: 1900, front: "עֵ'ימֶה", back: "ענן", topic: "טבע", meeting: 16 },
+    { id: 1901, front: "בַּחֶר", back: "ים", topic: "טבע", meeting: 16 },
+    { id: 1902, front: "גַ'בַּל", back: "הר", topic: "טבע", meeting: 16 },
+    { id: 1903, front: "וַאדִי", back: "עמק", topic: "טבע", meeting: 16 },
+    { id: 1904, front: "שַטّ", back: "חוף", topic: "טבע", meeting: 16 },
+    { id: 1905, front: "וַרְדֶה", back: "פרח", topic: "טבע", meeting: 16 },
+    { id: 1906, front: "כַּלֶבּ", back: "כלב", topic: "טבע", meeting: 16 },
+    { id: 1907, front: "בִּסֶּה", back: "חתול", topic: "טבע", meeting: 16 },
+    { id: 1908, front: "טַיّארַה", back: "מטוס", topic: "תחבורה", meeting: 16 },
+    { id: 1909, front: "חַ'רִיטַה", back: "מפה", topic: "תחבורה", meeting: 16 },
+    { id: 1910, front: "בַּנְזִין", back: "בנזין", topic: "תחבורה", meeting: 16 },
+    { id: 1911, front: "סַיّארַה", back: "מכונית", topic: "תחבורה", meeting: 16 },
+    { id: 1912, front: "חֻזֶן", back: "עצב", topic: "רגשות", meeting: 16 },
+    { id: 1913, front: "עַצַבִּי", back: "עצבני", topic: "רגשות", meeting: 16 },
+    { id: 1914, front: "תַעַבּ", back: "עייפות", topic: "רגשות", meeting: 16 },
+    { id: 1915, front: "חֻבּ", back: "אהבה", topic: "רגשות", meeting: 16 },
 ];
 
 const ALPHABET = [
@@ -3968,7 +4021,7 @@ const READY_PCT = 50;
    Nothing is ever locked. The meeting you mark simply decides which material
    the practice queues draw on, so the app follows the course rather than
    deciding when you are allowed to move on. */
-const TOTAL_MEETINGS = 15;
+const TOTAL_MEETINGS = 16;
 
 function itemMeeting(item) {
     return item && typeof item.meeting === "number" ? item.meeting : 0;

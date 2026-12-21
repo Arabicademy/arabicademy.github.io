@@ -14555,6 +14555,422 @@
    "back": "פרצוף",
    "form": null,
    "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1864,
+   "front": "וַגַ'ע",
+   "back": "כאב",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1865,
+   "front": "צֻדַאע",
+   "back": "כאב ראש",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1866,
+   "front": "דַוַא",
+   "back": "תרופה",
+   "form": "יחיד",
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1867,
+   "front": "אַדְוִיֶה",
+   "back": "תרופות",
+   "form": "רבים",
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1868,
+   "front": "סַעְלֶה",
+   "back": "שיעול",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1869,
+   "front": "רַשֶח",
+   "back": "הצטננות",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1870,
+   "front": "גֻ'רֶח",
+   "back": "פצע",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1871,
+   "front": "צַיְדַלִיֶּה",
+   "back": "בית מרקחת",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1872,
+   "front": "סֻחוּנֶה",
+   "back": "חום גבוה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1873,
+   "front": "בַּטֶן",
+   "back": "בטן",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1874,
+   "front": "סִן",
+   "back": "שן",
+   "form": "יחיד",
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1875,
+   "front": "אַסְנַאן",
+   "back": "שיניים",
+   "form": "רבים",
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1876,
+   "front": "חְצַאן",
+   "back": "סוס",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1877,
+   "front": "גַ'מַל",
+   "back": "גמל",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1878,
+   "front": "בַּקַרַה",
+   "back": "פרה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1879,
+   "front": "דְגַ'אגֶ'ה",
+   "back": "תרנגולת",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1880,
+   "front": "סַמַכֶּה",
+   "back": "דג",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1881,
+   "front": "עַצְפוּר",
+   "back": "ציפור",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1882,
+   "front": "חְמַאר",
+   "back": "חמור",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1883,
+   "front": "גַ'אכֵּית",
+   "back": "מעיל",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1884,
+   "front": "פֻסְטַאן",
+   "back": "שמלה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1885,
+   "front": "תַנּוּרַה",
+   "back": "חצאית",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1886,
+   "front": "שוֹרְט",
+   "back": "מכנסיים קצרים",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1887,
+   "front": "כַּלְסַאת",
+   "back": "גרביים",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1888,
+   "front": "חִזַאם",
+   "back": "חגורה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1889,
+   "front": "בֵיצַ'ה",
+   "back": "ביצה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1890,
+   "front": "גִ'בְּנֶה",
+   "back": "גבינה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1891,
+   "front": "לַבַּן",
+   "back": "יוגורט",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1892,
+   "front": "זֻבְּדֶה",
+   "back": "חמאה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1893,
+   "front": "מִלֶח",
+   "back": "מלח",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1894,
+   "front": "רֻז",
+   "back": "אורז",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1895,
+   "front": "בַּטַאטַה",
+   "back": "תפוחי אדמה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1896,
+   "front": "בַּצַל",
+   "back": "בצל",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1897,
+   "front": "עַסַל",
+   "back": "דבש",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1898,
+   "front": "שוֹרַבַּה",
+   "back": "מרק",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1899,
+   "front": "תַלֶג'",
+   "back": "שלג",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1900,
+   "front": "עֵ'ימֶה",
+   "back": "ענן",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1901,
+   "front": "בַּחֶר",
+   "back": "ים",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1902,
+   "front": "גַ'בַּל",
+   "back": "הר",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1903,
+   "front": "וַאדִי",
+   "back": "עמק",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1904,
+   "front": "שַטّ",
+   "back": "חוף",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1905,
+   "front": "וַרְדֶה",
+   "back": "פרח",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1906,
+   "front": "כַּלֶבּ",
+   "back": "כלב",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1907,
+   "front": "בִּסֶּה",
+   "back": "חתול",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1908,
+   "front": "טַיّארַה",
+   "back": "מטוס",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1909,
+   "front": "חַ'רִיטַה",
+   "back": "מפה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1910,
+   "front": "בַּנְזִין",
+   "back": "בנזין",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1911,
+   "front": "סַיّארַה",
+   "back": "מכונית",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1912,
+   "front": "חֻזֶן",
+   "back": "עצב",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1913,
+   "front": "עַצַבִּי",
+   "back": "עצבני",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1914,
+   "front": "תַעַבּ",
+   "back": "עייפות",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 16,
+   "id": 1915,
+   "front": "חֻבּ",
+   "back": "אהבה",
+   "form": null,
+   "gender": null
   }
  ],
  "sentences": [
@@ -16284,7 +16700,8 @@
   12,
   13,
   14,
-  15
+  15,
+  16
  ],
  "locked_meetings_sentences": [
   1,
