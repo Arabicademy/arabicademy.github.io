@@ -14971,6 +14971,326 @@
    "back": "אהבה",
    "form": null,
    "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1916,
+   "front": "תַמְרִין",
+   "back": "אימון",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1917,
+   "front": "אֻדֶן",
+   "back": "אוזן",
+   "form": "יחיד",
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1918,
+   "front": "אָדַאן",
+   "back": "אוזניים",
+   "form": "רבים",
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1919,
+   "front": "מַנְחַ'אר",
+   "back": "אף",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1920,
+   "front": "תֻם",
+   "back": "פה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1921,
+   "front": "שַעֶר",
+   "back": "שיער",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1922,
+   "front": "רַקַבֶּה",
+   "back": "צוואר",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1923,
+   "front": "כִּתֶף",
+   "back": "כתף",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1924,
+   "front": "אִצְבַּע",
+   "back": "אצבע",
+   "form": "יחיד",
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1925,
+   "front": "אַצַאבֶּע",
+   "back": "אצבעות",
+   "form": "רבים",
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1926,
+   "front": "רִגֶ'ל",
+   "back": "רגל",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1927,
+   "front": "רֻכְּבֶּה",
+   "back": "ברך",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1928,
+   "front": "חַ'רִיף",
+   "back": "סתיו",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1929,
+   "front": "רַבִּיע",
+   "back": "אביב",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1930,
+   "front": "עַאצְפֶה",
+   "back": "סערה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1931,
+   "front": "בַּרְק",
+   "back": "ברק",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1932,
+   "front": "רַעֶד",
+   "back": "רעם",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1933,
+   "front": "צַבַּאבּ",
+   "back": "ערפל",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1934,
+   "front": "נַגַ'אח",
+   "back": "הצלחה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1935,
+   "front": "פַשַל",
+   "back": "כישלון",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1936,
+   "front": "מַהַמֶּה",
+   "back": "משימה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1937,
+   "front": "גִ'דّ",
+   "back": "סבא",
+   "form": null,
+   "gender": "m"
+  },
+  {
+   "meeting": 17,
+   "id": 1938,
+   "front": "גַ'דֶּה",
+   "back": "סבתא",
+   "form": null,
+   "gender": "f"
+  },
+  {
+   "meeting": 17,
+   "id": 1939,
+   "front": "צַ'יְף",
+   "back": "אורח",
+   "form": "יחיד",
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1940,
+   "front": "צְיוּף",
+   "back": "אורחים",
+   "form": "רבים",
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1941,
+   "front": "חַפִיד",
+   "back": "נכד",
+   "form": null,
+   "gender": "m"
+  },
+  {
+   "meeting": 17,
+   "id": 1942,
+   "front": "חַפִידֶה",
+   "back": "נכדה",
+   "form": null,
+   "gender": "f"
+  },
+  {
+   "meeting": 17,
+   "id": 1943,
+   "front": "תֻפַּאח",
+   "back": "תפוח",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1944,
+   "front": "מוֹז",
+   "back": "בננה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1945,
+   "front": "עִנַבּ",
+   "back": "ענבים",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1946,
+   "front": "פֻלְפֻל",
+   "back": "פלפל",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1947,
+   "front": "חֻמֻּץ",
+   "back": "חומוס",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1948,
+   "front": "גַזַר",
+   "back": "גזר",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1949,
+   "front": "חַ'ס",
+   "back": "חסה",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1950,
+   "front": "רֻמַּאן",
+   "back": "רימון",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1951,
+   "front": "תִין",
+   "back": "תאנים",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1952,
+   "front": "דֻרַה",
+   "back": "תירס",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1953,
+   "front": "קַאמוּס",
+   "back": "מילון",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1954,
+   "front": "תַרְגַ'מֶה",
+   "back": "תרגום",
+   "form": null,
+   "gender": null
+  },
+  {
+   "meeting": 17,
+   "id": 1955,
+   "front": "מַעְנַא",
+   "back": "משמעות",
+   "form": null,
+   "gender": null
   }
  ],
  "sentences": [
@@ -16701,7 +17021,8 @@
   13,
   14,
   15,
-  16
+  16,
+  17
  ],
  "locked_meetings_sentences": [
   1,

@@ -191,7 +191,7 @@ try {
     throw new Error("React / ReactDOM לא נטענו מה-CDN (בדוק חיבור לאינטרנט או חסימת סקריפטים).");
   }
 "use strict";
-const APP_BUILD = "21.12 · 132";   // bump this every time the file is replaced
+const APP_BUILD = "21.12 · 133";   // bump this every time the file is replaced
 
 /* The institute logo, carried inline so the page stays a single file.
    STAMP is the round seal (full-screen waits); LOCKUP is the horizontal name
@@ -3339,6 +3339,47 @@ const DEFAULT_VOCAB = [
     { id: 1913, front: "עַצַבִּי", back: "עצבני", topic: "רגשות", meeting: 16 },
     { id: 1914, front: "תַעַבּ", back: "עייפות", topic: "רגשות", meeting: 16 },
     { id: 1915, front: "חֻבּ", back: "אהבה", topic: "רגשות", meeting: 16 },
+    // ---- meeting 17 ----
+    { id: 1916, front: "תַמְרִין", back: "אימון", topic: "ספורט וכושר", meeting: 17 },
+    { id: 1917, front: "אֻדֶן", back: "אוזן", topic: "גוף האדם", form: "יחיד", pair: [1918], meeting: 17 },
+    { id: 1918, front: "אָדַאן", back: "אוזניים", topic: "גוף האדם", form: "רבים", pair: [1917], meeting: 17 },
+    { id: 1919, front: "מַנְחַ'אר", back: "אף", topic: "גוף האדם", meeting: 17 },
+    { id: 1920, front: "תֻם", back: "פה", topic: "גוף האדם", meeting: 17 },
+    { id: 1921, front: "שַעֶר", back: "שיער", topic: "גוף האדם", meeting: 17 },
+    { id: 1922, front: "רַקַבֶּה", back: "צוואר", topic: "גוף האדם", meeting: 17 },
+    { id: 1923, front: "כִּתֶף", back: "כתף", topic: "גוף האדם", meeting: 17 },
+    { id: 1924, front: "אִצְבַּע", back: "אצבע", topic: "גוף האדם", form: "יחיד", pair: [1925], meeting: 17 },
+    { id: 1925, front: "אַצַאבֶּע", back: "אצבעות", topic: "גוף האדם", form: "רבים", pair: [1924], meeting: 17 },
+    { id: 1926, front: "רִגֶ'ל", back: "רגל", topic: "גוף האדם", meeting: 17 },
+    { id: 1927, front: "רֻכְּבֶּה", back: "ברך", topic: "גוף האדם", meeting: 17 },
+    { id: 1928, front: "חַ'רִיף", back: "סתיו", topic: "מזג אוויר ועונות", meeting: 17 },
+    { id: 1929, front: "רַבִּיע", back: "אביב", topic: "מזג אוויר ועונות", meeting: 17 },
+    { id: 1930, front: "עַאצְפֶה", back: "סערה", topic: "מזג אוויר ועונות", meeting: 17 },
+    { id: 1931, front: "בַּרְק", back: "ברק", topic: "מזג אוויר ועונות", meeting: 17 },
+    { id: 1932, front: "רַעֶד", back: "רעם", topic: "מזג אוויר ועונות", meeting: 17 },
+    { id: 1933, front: "צַבַּאבּ", back: "ערפל", topic: "מזג אוויר ועונות", meeting: 17 },
+    { id: 1934, front: "נַגַ'אח", back: "הצלחה", topic: "עבודה ולימודים", meeting: 17 },
+    { id: 1935, front: "פַשַל", back: "כישלון", topic: "עבודה ולימודים", meeting: 17 },
+    { id: 1936, front: "מַהַמֶּה", back: "משימה", topic: "עבודה ולימודים", meeting: 17 },
+    { id: 1937, front: "גִ'דّ", back: "סבא", topic: "משפחה ויחסים", meeting: 17, gender: "m", mate: 1938 },
+    { id: 1938, front: "גַ'דֶּה", back: "סבתא", topic: "משפחה ויחסים", meeting: 17, gender: "f", mate: 1937 },
+    { id: 1939, front: "צַ'יְף", back: "אורח", topic: "משפחה ויחסים", form: "יחיד", pair: [1940], meeting: 17 },
+    { id: 1940, front: "צְיוּף", back: "אורחים", topic: "משפחה ויחסים", form: "רבים", pair: [1939], meeting: 17 },
+    { id: 1941, front: "חַפִיד", back: "נכד", topic: "משפחה ויחסים", meeting: 17, gender: "m", mate: 1942 },
+    { id: 1942, front: "חַפִידֶה", back: "נכדה", topic: "משפחה ויחסים", meeting: 17, gender: "f", mate: 1941 },
+    { id: 1943, front: "תֻפַּאח", back: "תפוח", topic: "פירות וירקות", meeting: 17 },
+    { id: 1944, front: "מוֹז", back: "בננה", topic: "פירות וירקות", meeting: 17 },
+    { id: 1945, front: "עִנַבּ", back: "ענבים", topic: "פירות וירקות", meeting: 17 },
+    { id: 1946, front: "פֻלְפֻל", back: "פלפל", topic: "פירות וירקות", meeting: 17 },
+    { id: 1947, front: "חֻמֻּץ", back: "חומוס", topic: "פירות וירקות", meeting: 17 },
+    { id: 1948, front: "גַזַר", back: "גזר", topic: "פירות וירקות", meeting: 17 },
+    { id: 1949, front: "חַ'ס", back: "חסה", topic: "פירות וירקות", meeting: 17 },
+    { id: 1950, front: "רֻמַּאן", back: "רימון", topic: "פירות וירקות", meeting: 17 },
+    { id: 1951, front: "תִין", back: "תאנים", topic: "פירות וירקות", meeting: 17 },
+    { id: 1952, front: "דֻרַה", back: "תירס", topic: "פירות וירקות", meeting: 17 },
+    { id: 1953, front: "קַאמוּס", back: "מילון", topic: "לימודים וידע", meeting: 17 },
+    { id: 1954, front: "תַרְגַ'מֶה", back: "תרגום", topic: "לימודים וידע", meeting: 17 },
+    { id: 1955, front: "מַעְנַא", back: "משמעות", topic: "לימודים וידע", meeting: 17 },
 ];
 
 const ALPHABET = [
@@ -4021,7 +4062,7 @@ const READY_PCT = 50;
    Nothing is ever locked. The meeting you mark simply decides which material
    the practice queues draw on, so the app follows the course rather than
    deciding when you are allowed to move on. */
-const TOTAL_MEETINGS = 16;
+const TOTAL_MEETINGS = 17;
 
 function itemMeeting(item) {
     return item && typeof item.meeting === "number" ? item.meeting : 0;
