@@ -23,7 +23,7 @@
   "עליהם בשאלה פתוחה. שתי הצורות נכונות."
  ],
  "version": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "words": [
   {
    "meeting": 1,
@@ -63,7 +63,10 @@
    "front": "מַרְחַבַּא",
    "back": "שלום רב",
    "form": null,
-   "gender": null
+   "gender": null,
+   "accept": [
+    "שלום"
+   ]
   },
   {
    "meeting": 1,
@@ -71,7 +74,10 @@
    "front": "מַרְחַבְּתֵין",
    "back": "רב שלומות",
    "form": null,
-   "gender": null
+   "gender": null,
+   "accept": [
+    "שלום רב"
+   ]
   },
   {
    "meeting": 1,
@@ -711,7 +717,10 @@
    "front": "וִזַארַאת",
    "back": "משרדי ממשלה",
    "form": "רבים",
-   "gender": null
+   "gender": null,
+   "accept": [
+    "משרדים ממשלתיים"
+   ]
   },
   {
    "meeting": 1,

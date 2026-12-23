@@ -191,7 +191,7 @@ try {
     throw new Error("React / ReactDOM לא נטענו מה-CDN (בדוק חיבור לאינטרנט או חסימת סקריפטים).");
   }
 "use strict";
-const APP_BUILD = "21.12 · 134";   // bump this every time the file is replaced
+const APP_BUILD = "23.12 · 135";   // bump this every time the file is replaced
 
 /* The institute logo, carried inline so the page stays a single file.
    STAMP is the round seal (full-screen waits); LOCKUP is the horizontal name
@@ -1450,8 +1450,8 @@ const DEFAULT_VOCAB = [
     { id: 2, front: "צַבַּאח (אל)נّוּר", back: "בוקר אור", topic: "ברכות", meeting: 1 },
     { id: 3, front: "מַסַא (א)לְחֵ'יר", back: "ערב טוב", topic: "ברכות", meeting: 1 },
     { id: 4, front: "מַסַא (אל)נّוּר", back: "ערב אור", topic: "ברכות", meeting: 1 },
-    { id: 5, front: "מַרְחַבַּא", back: "שלום רב", topic: "ברכות", meeting: 1 },
-    { id: 6, front: "מַרְחַבְּתֵין", back: "רב שלומות", topic: "ברכות", meeting: 1 },
+    { id: 5, front: "מַרְחַבַּא", back: "שלום רב", accept: ["שלום"], topic: "ברכות", meeting: 1 },
+    { id: 6, front: "מַרְחַבְּתֵין", back: "רב שלומות", accept: ["שלום רב"], topic: "ברכות", meeting: 1 },
     { id: 7, front: "אַהְלַן וְסַהְלַן", back: "שלום וברכה", topic: "ברכות", meeting: 1 },
     { id: 8, front: "אַהְלַן וְסַהְלַן בִּיכּ", back: "שלום וברכה לך", topic: "ברכות", meeting: 1 },
     { id: 9, front: "אִסֵם", back: "שם", topic: "מושגים", form: "יחיד", pair: [70], meeting: 1 },
@@ -1531,7 +1531,7 @@ const DEFAULT_VOCAB = [
     { id: 83, front: "שַרִכַּאת", back: "חברות (ארגונים / עסקים)", topic: "לימודים ומוסדות", form: "רבים", pair: [27], meeting: 1 },
     { id: 84, front: "מֻחַאמִיִّין", back: "עורכי דין", topic: "אנשים ותפקידים", form: "רבים", pair: [28], meeting: 1, gender: "m", mate: 85 },
     { id: 85, front: "מֻחַאמִיַّאת", back: "עורכות דין", topic: "אנשים ותפקידים", form: "רבים", pair: [29], meeting: 1, gender: "f", mate: 84 },
-    { id: 86, front: "וִזַארַאת", back: "משרדי ממשלה", topic: "לימודים ומוסדות", form: "רבים", pair: [30], meeting: 1 },
+    { id: 86, front: "וִזַארַאת", back: "משרדי ממשלה", accept: ["משרדים ממשלתיים"], topic: "לימודים ומוסדות", form: "רבים", pair: [30], meeting: 1 },
     { id: 87, front: "תַלַאמִיז", back: "תלמידים", topic: "אנשים ותפקידים", form: "רבים", pair: [32], meeting: 1, gender: "m", mate: 88 },
     { id: 88, front: "תִלְמִיזַאת", back: "תלמידות", topic: "אנשים ותפקידים", form: "רבים", pair: [33], meeting: 1, gender: "f", mate: 87 },
     { id: 89, front: "אַצְחַאבּ", back: "חברים / בעלי עסק", topic: "אנשים ותפקידים", form: "רבים", pair: [34], meeting: 1, gender: "m", mate: 90 },
