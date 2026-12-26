@@ -191,7 +191,7 @@ try {
     throw new Error("React / ReactDOM לא נטענו מה-CDN (בדוק חיבור לאינטרנט או חסימת סקריפטים).");
   }
 "use strict";
-const APP_BUILD = "23.12 · 135";   // bump this every time the file is replaced
+const APP_BUILD = "26.12 · 136";   // bump this every time the file is replaced
 
 /* The institute logo, carried inline so the page stays a single file.
    STAMP is the round seal (full-screen waits); LOCKUP is the horizontal name
@@ -3380,6 +3380,51 @@ const DEFAULT_VOCAB = [
     { id: 1953, front: "קַאמוּס", back: "מילון", topic: "לימודים וידע", meeting: 17 },
     { id: 1954, front: "תַרְגַ'מֶה", back: "תרגום", topic: "לימודים וידע", meeting: 17 },
     { id: 1955, front: "מַעְנַא", back: "משמעות", topic: "לימודים וידע", meeting: 17 },
+    { id: 1956, front: "לְסַאן", back: "לשון", topic: "גוף ובריאות", meeting: 18 },
+    { id: 1957, front: "חַ'דّ", back: "לחי", topic: "גוף ובריאות", meeting: 18 },
+    { id: 1958, front: "פַחְ'ד'", back: "ירך", topic: "גוף ובריאות", meeting: 18 },
+    { id: 1959, front: "טֻ'פֶר", back: "ציפורן", topic: "גוף ובריאות", meeting: 18, form: "יחיד", pair: [1960] },
+    { id: 1960, front: "אַטַ'אפֶר", back: "ציפורניים", topic: "גוף ובריאות", meeting: 18, form: "רבים", pair: [1959] },
+    { id: 1961, front: "קַמַר", back: "ירח", topic: "טבע ומזג אוויר", meeting: 18 },
+    { id: 1962, front: "צַחְרַא", back: "מדבר", topic: "טבע ומזג אוויר", meeting: 18 },
+    { id: 1963, front: "גַ'זִירֶה", back: "אי", topic: "טבע ומזג אוויר", meeting: 18 },
+    { id: 1964, front: "בְּחֵירַה", back: "אגם", topic: "טבע ומזג אוויר", meeting: 18 },
+    { id: 1965, front: "נַהֶר", back: "נהר", topic: "טבע ומזג אוויר", meeting: 18 },
+    { id: 1966, front: "שַלַּאל", back: "מפל", topic: "טבע ומזג אוויר", meeting: 18 },
+    { id: 1967, front: "דְגַ'אג'", back: "עוף", topic: "אוכל, פירות וירקות", meeting: 18 },
+    { id: 1968, front: "נַעְנַע", back: "נענע", topic: "אוכל, פירות וירקות", meeting: 18 },
+    { id: 1969, front: "אַבּוֹכַּאדוֹ", back: "אבוקדו", topic: "אוכל, פירות וירקות", meeting: 18 },
+    { id: 1970, front: "מַאנְגַ'ה", back: "מנגו", topic: "אוכל, פירות וירקות", meeting: 18 },
+    { id: 1971, front: "חוֹח'", back: "אפרסק", topic: "אוכל, פירות וירקות", meeting: 18 },
+    { id: 1972, front: "מִשְמִש", back: "משמש", topic: "אוכל, פירות וירקות", meeting: 18 },
+    { id: 1973, front: "בַּרְקוּק", back: "שזיף", topic: "אוכל, פירות וירקות", meeting: 18 },
+    { id: 1974, front: "אַנַאנַאס", back: "אננס", topic: "אוכל, פירות וירקות", meeting: 18 },
+    { id: 1975, front: "פִיזַה", back: "ויזה", topic: "תחבורה ונסיעות", meeting: 18 },
+    { id: 1976, front: "קַארֶבּ", back: "סירה", topic: "תחבורה ונסיעות", meeting: 18 },
+    { id: 1977, front: "מִתְרוֹ", back: "מטרו", topic: "תחבורה ונסיעות", meeting: 18 },
+    { id: 1978, front: "נַטַּ'ארַאת שַמְס", back: "משקפי שמש", topic: "לבוש ואביזרים", meeting: 18 },
+    { id: 1979, front: "חַ'אתֶם", back: "טבעת", topic: "לבוש ואביזרים", meeting: 18 },
+    { id: 1980, front: "מַתַ'ל", back: "דוגמה", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1981, front: "מוּסִיקַה", back: "מוזיקה", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1982, front: "פִלֶם", back: "סרט", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1983, front: "חִלֶם", back: "חלום", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1984, front: "חַקִיקַה", back: "אמת", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1985, front: "סַבַּבּ", back: "סיבה", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1986, front: "סִרّ", back: "סוד", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1987, front: "חֻרִّיֶּה", back: "חופש", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1988, front: "חַרְבּ", back: "מלחמה", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1989, front: "מֻסְתַקְבַּל", back: "עתיד", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1990, front: "זִכְּרַא", back: "זיכרון", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1991, front: "מוֹת", back: "מוות", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1992, front: "פַנّ", back: "אמנות", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1993, front: "מֻגְ'תַמַע", back: "חברה", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1994, front: "אִנְתִחַ'אבַּאת", back: "בחירות", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1995, front: "צַחַאפֶה", back: "עיתונות", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1996, front: "אִחְתִרַאם", back: "כבוד", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1997, front: "אִימַאן", back: "אמונה", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1998, front: "עַקֶל", back: "שכל", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 1999, front: "חַ'טַר", back: "סכנה", topic: "מושגים ויומיום", meeting: 18 },
+    { id: 2000, front: "אִחְ'תִיַאר", back: "בחירה", topic: "מושגים ויומיום", meeting: 18 },
 ];
 
 const ALPHABET = [
@@ -4062,7 +4107,7 @@ const READY_PCT = 50;
    Nothing is ever locked. The meeting you mark simply decides which material
    the practice queues draw on, so the app follows the course rather than
    deciding when you are allowed to move on. */
-const TOTAL_MEETINGS = 17;
+const TOTAL_MEETINGS = 18;
 
 function itemMeeting(item) {
     return item && typeof item.meeting === "number" ? item.meeting : 0;
