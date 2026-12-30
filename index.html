@@ -191,7 +191,7 @@ try {
     throw new Error("React / ReactDOM לא נטענו מה-CDN (בדוק חיבור לאינטרנט או חסימת סקריפטים).");
   }
 "use strict";
-const APP_BUILD = "26.12 · 136";   // bump this every time the file is replaced
+const APP_BUILD = "30.12 · 137";   // bump this every time the file is replaced
 
 /* The institute logo, carried inline so the page stays a single file.
    STAMP is the round seal (full-screen waits); LOCKUP is the horizontal name
@@ -7858,9 +7858,25 @@ function PairGame({ kind, banks, applyResult, onBack, onSessionDone }) {
 /* ---- beat the clock -----------------------------------------------------
    Sixty seconds of multiple choice. Recognising a word under time pressure is
    a different skill from recognising it at leisure, and closer to what a
-   conversation demands. */
+   conversation demands.
+
+   The questions come only from words waiting for review today. The game is
+   part of the noon routine, and a question on a word that is not due does
+   nothing for the day's queue — worse, answering it right pushes that word
+   further out. Letters are left out for the same reason: they are not part
+   of the waiting count. Only when fewer than four words are due — too few
+   to build a question with three distractors — does it fall back to the
+   whole open deck, so the game still runs on a quiet day. */
+function buildClockDeck(banks) {
+    const due = buildDeck("vocab", banks).filter(isDue);
+    return due.length >= 4 ? due : buildDeck("mix", banks);
+}
+
 function ClockGame({ banks, applyResult, onBack, dir, setDir, onSessionDone }) {
-    const deck = useMemo(() => buildDeck("mix", banks), [banks]);
+    /* A snapshot, not a live view: answering a word right takes it out of
+       today's queue, and a deck that shrank mid-game would shift every
+       index in `order`. The deck is rebuilt on each start instead. */
+    const [deck, setDeck] = useState(() => buildClockDeck(banks));
     const [order, setOrder] = useState(() => composeSession(deck, banks.meeting, deck.length));
     const [pos, setPos] = useState(0);
     const [question, setQuestion] = useState(null);
@@ -7872,7 +7888,9 @@ function ClockGame({ banks, applyResult, onBack, dir, setDir, onSessionDone }) {
     const stepRef = useRef(null);
 
     const start = () => {
-        setOrder(composeSession(deck, banks.meeting, deck.length));
+        const fresh = buildClockDeck(banks);
+        setDeck(fresh);
+        setOrder(composeSession(fresh, banks.meeting, fresh.length));
         setPos(0); setScore({ correct: 0, total: 0 });
         setLeft(GAME_SIZES.clock); setSelected(null);
         setFinished(false); setRunning(true);
@@ -7909,7 +7927,7 @@ function ClockGame({ banks, applyResult, onBack, dir, setDir, onSessionDone }) {
             React.createElement(Card, null,
                 React.createElement("h2", { className: "zl-display", style: { fontSize: "1.15rem", fontWeight: 800, marginBottom: 10 } }, "נגד השעון"),
                 React.createElement("p", { style: { color: "var(--ink-muted)", fontSize: "0.88rem", lineHeight: 1.7, marginBottom: 16 } },
-                    GAME_SIZES.clock + " שניות, כמה שאלות שתספיק. מילים ואותיות מעורבבות."),
+                    GAME_SIZES.clock + " שניות, כמה שאלות שתספיק. השאלות מהמילים שממתינות לחזרה היום."),
                 React.createElement(PrimaryButton, { onClick: start }, "התחל"))));
     }
 
