@@ -191,7 +191,7 @@ try {
     throw new Error("React / ReactDOM לא נטענו מה-CDN (בדוק חיבור לאינטרנט או חסימת סקריפטים).");
   }
 "use strict";
-const APP_BUILD = "30.12 · 137";   // bump this every time the file is replaced
+const APP_BUILD = "31.12 · 138";   // bump this every time the file is replaced
 
 /* The institute logo, carried inline so the page stays a single file.
    STAMP is the round seal (full-screen waits); LOCKUP is the horizontal name
@@ -4187,6 +4187,21 @@ function dueTodayCount(list, upTo) {
     }).length;
 }
 
+/* Tomorrow's queue, as it will actually look tomorrow morning: everything
+   still waiting today carries over, plus whatever falls due tomorrow —
+   including words answered right today for the first time in a row, which
+   the ladder brings back tomorrow. Counting only words scheduled tomorrow
+   made the number jump overnight by exactly the carryover. */
+function dueTomorrowCount(list, upTo) {
+    const end = new Date();
+    end.setDate(end.getDate() + 1);
+    end.setHours(23, 59, 59, 999);
+    return (list || []).filter((w) => {
+        if (upTo !== undefined && !isUnlocked(w, upTo)) return false;
+        return !w.dueAt || w.dueAt <= end.getTime();
+    }).length;
+}
+
 function scheduleNext(item, correct) {
     const streak = correct ? (item.streak || 0) + 1 : 0;
     const days = correct ? SRS_LADDER[Math.min(streak - 1, SRS_LADDER.length - 1)] : 0;
@@ -5111,6 +5126,7 @@ function RoutineTab({ checklist, setChecklist, navigateTo, vocab, letters, upTo 
         }));
     };
     const due = dueTodayCount(vocab, upTo);
+    const dueTomorrow = dueTomorrowCount(vocab, upTo);
     const streak = routineStreak(checklist);
 
     return (React.createElement("div", { className: "zl-anim" },
@@ -5154,7 +5170,7 @@ function RoutineTab({ checklist, setChecklist, navigateTo, vocab, letters, upTo 
                         React.createElement("span", { style: { color: "var(--ink-muted)" } }, r.desc))))) : null,
                 React.createElement("div", { className: "zl-due-line" },
                     React.createElement("span", null,
-                        due === 0 ? "אין מילים לחזרה היום" : due + " מילים ממתינות לחזרה היום"),
+                        (due === 0 ? "אין מילים לחזרה היום" : due + " מילים ממתינות לחזרה היום") + " · מחר " + dueTomorrow),
                     /* Mixed rather than flashcards only: a word met the same
                        way every time is remembered in that one shape. */
                     React.createElement(ArrowButton, { title: "התחל חזרה", onClick: () => navigateTo({ screen: "due" }) })));
@@ -9560,7 +9576,9 @@ function StatsTab({ vocab, letters, sentences, idioms, verbs, checklist, meeting
         /* Today's column is the same number the card above it shows. */
         const count = i === 0
             ? due
-            : openVocab.filter((w) => w.dueAt && w.dueAt >= from && w.dueAt < to).length;
+            : i === 1
+                ? dueTomorrowCount(openVocab)
+                : openVocab.filter((w) => w.dueAt && w.dueAt >= from && w.dueAt < to).length;
         week.push({ label: i === 0 ? "היום" : ["א", "ב", "ג", "ד", "ה", "ו", "ש"][day.getDay()], count: count, today: i === 0 });
     }
     const peak = Math.max(1, ...week.map((d) => d.count));
